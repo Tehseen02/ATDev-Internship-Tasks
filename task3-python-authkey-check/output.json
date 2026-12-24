@@ -1,20 +1,14 @@
 [
   {
     "key": "abc123",
-    "created_date": "2026-12-20",
+    "created_date": "20-12-2026",
     "age_days": 4,
     "status": "VALID"
   },
   {
     "key": "xyz789",
-    "created_date": "2026-11-20",
+    "created_date": "20-11-2026",
     "age_days": 34,
     "status": "EXPIRED"
-  },
-  {
-    "key": "pqr456",
-    "created_date": "2026-12-01",
-    "age_days": 23,
-    "status": "VALID"
   }
 ]

@@ -1,14 +1,6 @@
-[
-  {
-    "key": "abc123",
-    "created_date": "2026-12-20"
-  },
-  {
-    "key": "xyz789",
-    "created_date": "2026-11-20"
-  },
-  {
-    "key": "pqr456",
-    "created_date": "2026-12-01"
-  }
-]
+{
+  "authKey1": "abc123",
+  "authKey2": "xyz789",
+  "authKey1CreatedOn": "20-12-2026",
+  "authKey2CreatedOn": "20-11-2026"
+}
